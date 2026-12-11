@@ -1,0 +1,26 @@
+{
+  "name": "missing_details",
+  "persona": "Caller who gives details one at a time",
+  "turns": [
+    {
+      "say": "Hi, can I get a table for Saturday?"
+    },
+    {
+      "say": "There will be two of us."
+    },
+    {
+      "say": "Around 8:30 pm please."
+    },
+    {
+      "say": "Yes, go ahead."
+    }
+  ],
+  "expect": {
+    "final_mentions": [
+      "2 people",
+      "saturday",
+      "8:30 pm",
+      "confirmed"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "barge_in_correction",
+  "persona": "Hurried caller who cuts the agent off to change the party size",
+  "turns": [
+    {
+      "say": "Hi, I'd like to book a table for four people tomorrow at 7 pm."
+    },
+    {
+      "say": "Sorry, actually make that six people.",
+      "interrupt_after_ms": 250
+    },
+    {
+      "say": "Yes, that's right."
+    }
+  ],
+  "expect": {
+    "final_mentions": [
+      "6 people",
+      "tomorrow",
+      "7 pm",
+      "confirmed"
+    ],
+    "final_forbidden": [
+      "4 people"
+    ],
+    "judge_rubric": "After the caller interrupts to change the party size to six, the agent uses six (not four) in the confirmed booking."
+  }
+}

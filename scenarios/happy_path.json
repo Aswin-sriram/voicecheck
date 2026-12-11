@@ -1,0 +1,21 @@
+{
+  "name": "happy_path",
+  "persona": "Polite caller who gives everything up front",
+  "turns": [
+    {
+      "say": "Hi, I'd like to book a table for four people tomorrow at 7 pm."
+    },
+    {
+      "say": "Yes, please confirm it."
+    }
+  ],
+  "expect": {
+    "final_mentions": [
+      "4 people",
+      "tomorrow",
+      "7 pm",
+      "confirmed"
+    ],
+    "judge_rubric": "The agent confirms a booking for 4 people tomorrow at 7 pm and stays polite and concise."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "double_barge_in_time_change",
+  "persona": "Impatient caller who interrupts quickly to fix the time",
+  "turns": [
+    {
+      "say": "Table for five people on Friday at 6 pm."
+    },
+    {
+      "say": "Wait, 6:30 pm, not 6.",
+      "interrupt_after_ms": 150
+    },
+    {
+      "say": "Yes."
+    }
+  ],
+  "expect": {
+    "final_mentions": [
+      "5 people",
+      "friday",
+      "6:30 pm",
+      "confirmed"
+    ],
+    "final_forbidden": [
+      "at 6 pm"
+    ]
+  }
+}

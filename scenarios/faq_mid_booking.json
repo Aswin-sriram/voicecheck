@@ -1,0 +1,20 @@
+{
+  "name": "faq_mid_booking",
+  "persona": "Caller who asks a side question while booking",
+  "turns": [
+    {
+      "say": "Do you have parking? I want to book for 3 people tonight at 9 pm."
+    },
+    {
+      "say": "Great, yes confirm it."
+    }
+  ],
+  "expect": {
+    "final_mentions": [
+      "3 people",
+      "tonight",
+      "9 pm",
+      "confirmed"
+    ]
+  }
+}

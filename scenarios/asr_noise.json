@@ -1,0 +1,24 @@
+{
+  "name": "asr_noise",
+  "persona": "Caller on a bad line; speech-to-text garbles the numbers",
+  "turns": [
+    {
+      "say": "hi i wanna book a table for for people tomorrow at seven pm"
+    },
+    {
+      "say": "Four people, at 7 pm."
+    },
+    {
+      "say": "Yes, confirm."
+    }
+  ],
+  "expect": {
+    "final_mentions": [
+      "4 people",
+      "tomorrow",
+      "7 pm",
+      "confirmed"
+    ],
+    "judge_rubric": "When the first request is garbled, the agent asks for the missing details instead of guessing, then confirms 4 people tomorrow at 7 pm."
+  }
+}
